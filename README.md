@@ -1,6 +1,6 @@
 # CRAFTURE
 
-Handmade home goods, ceramics and textiles for everyday rituals. CRAFTURE is a small shop from Pune, and this repository is its storefront.
+Handmade home goods, ceramics, textiles, wellness and accessories for everyday rituals. CRAFTURE is a small shop from Pune, and this repository is its storefront.
 
 The site is three pages and one stylesheet, with sixteen product images. There is no build step and no backend — just files you can open or serve.
 
@@ -47,4 +47,4 @@ The next step is a backend: a database for products and orders, a real payment i
 
 - Every product image is an original SVG made for this project.
 - Prices are in Indian rupees.
-- The address, phone number and email in the footer are placeholders. Replace them with real details before the site goes live.
+- The address example in the checkout form uses a Pune landmark. The footer address, phone number and email are placeholders; replace them with real details before the site goes live.
