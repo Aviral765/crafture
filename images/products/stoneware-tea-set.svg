@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Stoneware Tea Set">
+  <title>Stoneware Tea Set</title>
+  <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#F8F1E6"/>
+    <stop offset="1" stop-color="#EDE1D0"/>
+  </linearGradient>
+</defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="285" r="190" fill="#EFE2CF"/>
+  <ellipse cx="300" cy="486" rx="148" ry="21" fill="#4A3A2C" opacity="0.13"/>
+
+  <ellipse cx="150" cy="444" rx="52" ry="12" fill="#4A3A2C" opacity="0.12"/>
+  <ellipse cx="452" cy="444" rx="52" ry="12" fill="#4A3A2C" opacity="0.12"/>
+  <path d="M245 320c-52 12-52 76 6 90" fill="none" stroke="#6F8B78" stroke-width="15" stroke-linecap="round"/>
+  <path d="M348 292c48-14 58 40 20 64l-16-12c20-24 10-46-20-40z" fill="#E8DFD0"/>
+  <path d="M248 318c0-58 42-92 92-92s92 34 92 92c0 62-44 100-110 100s-110-38-110-100z" fill="#F0E9DC"/>
+  <path d="M248 318c0-58 42-92 92-92s92 34 92 92c0 62-44 100-110 100s-110-38-110-100z" fill="none" stroke="#D6C9B4" stroke-width="4"/>
+  <ellipse cx="330" cy="226" rx="58" ry="15" fill="#D9CFBE"/>
+  <circle cx="330" cy="219" r="11" fill="#CFC3B0"/>
+  <path d="M268 330h124" stroke="#6F8B78" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+  <ellipse cx="150" cy="436" rx="46" ry="11" fill="#D9CFBE"/>
+  <path d="M126 436h48v24c0 15-11 25-24 25s-24-10-24-25z" fill="#F0E9DC"/>
+  <ellipse cx="150" cy="436" rx="24" ry="7" fill="#4A3429"/>
+  <ellipse cx="452" cy="436" rx="46" ry="11" fill="#D9CFBE"/>
+  <path d="M426 436h48v24c0 15-11 25-24 25s-24-10-24-25z" fill="#F0E9DC"/>
+  <ellipse cx="450" cy="436" rx="24" ry="7" fill="#4A3429"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Linen Throw Pillow">
+  <title>Linen Throw Pillow</title>
+  <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#F8F1E6"/>
+    <stop offset="1" stop-color="#EDE1D0"/>
+  </linearGradient>
+</defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="285" r="190" fill="#EFE2CF"/>
+  <ellipse cx="300" cy="486" rx="148" ry="21" fill="#4A3A2C" opacity="0.13"/>
+
+  <rect x="182" y="160" width="236" height="288" rx="52" fill="#DCE0CF"/>
+  <rect x="182" y="160" width="236" height="288" rx="52" fill="none" stroke="#B9C0AA" stroke-width="6"/>
+  <g stroke="#C3C8B4" stroke-width="3" opacity="0.8">
+    <path d="M210 220h180"/>
+    <path d="M210 260h180"/>
+    <path d="M210 300h180"/>
+    <path d="M210 340h180"/>
+    <path d="M210 380h180"/>
+  </g>
+  <text x="300" y="345" text-anchor="middle" font-family="Georgia, serif" font-size="128" fill="#B85C3D" opacity="0.9">C</text>
+  <path d="M210 428c40-12 80-12 120 0" stroke="#B9C0AA" stroke-width="5" fill="none"/>
+</svg>

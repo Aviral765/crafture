@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Leather Journal">
+  <title>Leather Journal</title>
+  <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#F8F1E6"/>
+    <stop offset="1" stop-color="#EDE1D0"/>
+  </linearGradient>
+</defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="285" r="190" fill="#EFE2CF"/>
+  <ellipse cx="300" cy="486" rx="148" ry="21" fill="#4A3A2C" opacity="0.13"/>
+
+  <rect x="214" y="228" width="172" height="226" rx="9" fill="#97462C"/>
+  <rect x="232" y="246" width="136" height="190" rx="4" fill="#F4EBDD"/>
+  <path d="M232 246v190" stroke="#D8C9B4" stroke-width="4"/>
+  <g stroke="#B9A58D" stroke-width="2" stroke-dasharray="4 5">
+    <path d="M246 270h108"/><path d="M246 290h108"/><path d="M246 310h108"/><path d="M246 330h108"/><path d="M246 350h108"/>
+  </g>
+  <rect x="306" y="222" width="9" height="96" rx="4" fill="#C9A227"/>
+  <circle cx="300" cy="240" r="7" fill="#C9A227"/>
+  <path d="M226 418c30-14 74-14 104 0" stroke="#7A3522" stroke-width="4" fill="none"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Ember Ceramic Mug">
+  <title>Ember Ceramic Mug</title>
+  <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#F8F1E6"/>
+    <stop offset="1" stop-color="#EDE1D0"/>
+  </linearGradient>
+</defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="285" r="190" fill="#EFE2CF"/>
+  <ellipse cx="300" cy="486" rx="148" ry="21" fill="#4A3A2C" opacity="0.13"/>
+
+  <path d="M382 282c52-8 54 74 4 94-38 14-50-28-50-44" fill="none" stroke="#B85C3D" stroke-width="25" stroke-linecap="round"/>
+  <path d="M232 238h136v150c0 34-27 58-68 58s-68-24-68-58z" fill="url(#mugbody)"/>
+  <ellipse cx="300" cy="238" rx="68" ry="18" fill="#E8A184"/>
+  <ellipse cx="300" cy="238" rx="53" ry="12" fill="#4A3429"/>
+  <path d="M254 276c-7 42-1 84 15 108" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M248 318h92" stroke="#8E412B" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="mugbody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D47B5B"/>
+      <stop offset="1" stop-color="#B85C3D"/>
+    </linearGradient>
+  </defs>
+</svg>

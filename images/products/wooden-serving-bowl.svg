@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Wooden Serving Bowl">
+  <title>Wooden Serving Bowl</title>
+  <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#F8F1E6"/>
+    <stop offset="1" stop-color="#EDE1D0"/>
+  </linearGradient>
+</defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="285" r="190" fill="#EFE2CF"/>
+  <ellipse cx="300" cy="486" rx="148" ry="21" fill="#4A3A2C" opacity="0.13"/>
+
+  <path d="M170 300c10 84 58 132 130 132s120-48 130-132z" fill="url(#bowlwood)"/>
+  <ellipse cx="300" cy="300" rx="130" ry="32" fill="#DDB886"/>
+  <ellipse cx="300" cy="300" rx="104" ry="22" fill="#6F4B2F"/>
+  <g>
+    <ellipse cx="256" cy="306" rx="26" ry="17" fill="#E3B25C" transform="rotate(-18 256 306)"/>
+    <ellipse cx="342" cy="306" rx="26" ry="17" fill="#D9A94E" transform="rotate(18 342 306)"/>
+    <ellipse cx="300" cy="322" rx="24" ry="15" fill="#E9C176"/>
+    <path d="M256 292c-2-14 8-22 16-20" stroke="#6E7F64" stroke-width="3" fill="none"/>
+    <path d="M342 292c2-14-8-22-16-20" stroke="#6E7F64" stroke-width="3" fill="none"/>
+  </g>
+  <path d="M196 330c34 42 82 62 130 62" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bowlwood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D2A373"/>
+      <stop offset="1" stop-color="#A8784C"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Bamboo Diffuser">
+  <title>Bamboo Diffuser</title>
+  <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#F8F1E6"/>
+    <stop offset="1" stop-color="#EDE1D0"/>
+  </linearGradient>
+</defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="285" r="190" fill="#EFE2CF"/>
+  <ellipse cx="300" cy="486" rx="148" ry="21" fill="#4A3A2C" opacity="0.13"/>
+
+  <g stroke="#D9C9AC" stroke-width="5" stroke-linecap="round">
+    <path d="M286 232v150"/>
+    <path d="M306 232v150"/>
+    <path d="M326 232v150"/>
+    <path d="M268 240c-10 30-14 70-10 110"/>
+    <path d="M342 240c10 30 14 70 10 110"/>
+  </g>
+  <g fill="#8E9B78">
+    <ellipse cx="250" cy="300" rx="22" ry="10" transform="rotate(-30 250 300)"/>
+    <ellipse cx="352" cy="306" rx="22" ry="10" transform="rotate(30 352 306)"/>
+  </g>
+  <rect x="282" y="214" width="36" height="42" rx="6" fill="#4A4038"/>
+  <rect x="288" y="248" width="24" height="190" rx="12" fill="#B98254"/>
+  <rect x="288" y="248" width="24" height="190" rx="12" fill="none" stroke="#9A6944" stroke-width="3"/>
+  <path d="M288 352h24v66c0 14-11 24-24 24s-24-10-24-24z" fill="#B98254"/>
+  <ellipse cx="300" cy="248" rx="24" ry="9" fill="#D8A97E"/>
+  <path d="M288 390h24" stroke="#8E5F3F" stroke-width="4"/>
+</svg>

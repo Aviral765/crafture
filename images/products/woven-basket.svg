@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Woven Seagrass Basket">
+  <title>Woven Seagrass Basket</title>
+  <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#F8F1E6"/>
+    <stop offset="1" stop-color="#EDE1D0"/>
+  </linearGradient>
+</defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="285" r="190" fill="#EFE2CF"/>
+  <ellipse cx="300" cy="486" rx="148" ry="21" fill="#4A3A2C" opacity="0.13"/>
+
+  <defs>
+    <clipPath id="basketClip">
+      <path d="M218 238h164l-20 198c-8 22-34 34-62 34s-54-12-62-34z"/>
+    </clipPath>
+    <linearGradient id="basketBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D5AF82"/>
+      <stop offset="1" stop-color="#B98B5D"/>
+    </linearGradient>
+  </defs>
+  <path d="M232 232c-10-74 12-112 68-118 58-6 80 44 68 118" fill="none" stroke="#C9A274" stroke-width="13" stroke-linecap="round"/>
+  <path d="M368 232c10-74-12-112-68-118-58-6-80 44-68 118" fill="none" stroke="#C9A274" stroke-width="13" stroke-linecap="round"/>
+  <path d="M218 238h164l-20 198c-8 22-34 34-62 34s-54-12-62-34z" fill="url(#basketBody)"/>
+  <g clip-path="url(#basketClip)" stroke="#A67C51" stroke-width="3" opacity="0.75">
+    <path d="M210 285q90 22 180 0"/>
+    <path d="M210 325q90 22 180 0"/>
+    <path d="M210 365q90 22 180 0"/>
+    <path d="M210 405q90 22 180 0"/>
+    <path d="M250 238v204"/>
+    <path d="M282 238v204"/>
+    <path d="M314 238v204"/>
+    <path d="M346 238v204"/>
+  </g>
+  <ellipse cx="300" cy="238" rx="82" ry="22" fill="#E2C199"/>
+  <ellipse cx="300" cy="238" rx="64" ry="14" fill="#8C6744"/>
+  <path d="M246 398q54-42 108 0l-10 28h-88z" fill="#F1E8D8"/>
+  <path d="M254 398q54-32 92 0" fill="none" stroke="#D9CBB6" stroke-width="3"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Oak Serving Board">
+  <title>Oak Serving Board</title>
+  <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0" stop-color="#F8F1E6"/>
+    <stop offset="1" stop-color="#EDE1D0"/>
+  </linearGradient>
+</defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="285" r="190" fill="#EFE2CF"/>
+  <ellipse cx="300" cy="486" rx="148" ry="21" fill="#4A3A2C" opacity="0.13"/>
+
+  <rect x="140" y="248" width="320" height="150" rx="28" fill="url(#wood)"/>
+  <g fill="none" stroke="#9C6F45" stroke-opacity="0.45" stroke-width="3">
+    <path d="M170 285c60-14 120-14 180 0"/>
+    <path d="M165 320c70-12 130-12 200 0"/>
+    <path d="M180 360c55-10 115-10 170 0"/>
+    <path d="M210 400c70-10 120-10 190 0"/>
+  </g>
+  <ellipse cx="151" cy="323" rx="18" ry="42" fill="#B98757" opacity="0.8"/>
+  <g>
+    <path d="M382 356c-14-22-2-42 22-38 18 3 16 28-2 42z" fill="#E3B25C"/>
+    <circle cx="404" cy="344" r="16" fill="#E3B25C"/>
+    <circle cx="364" cy="330" r="13" fill="#D9A94E"/>
+    <circle cx="398" cy="372" r="11" fill="#D9A94E"/>
+    <path d="M404 328v-12" stroke="#6E7F64" stroke-width="3"/>
+  </g>
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8AE7C"/>
+      <stop offset="1" stop-color="#B98757"/>
+    </linearGradient>
+  </defs>
+</svg>
